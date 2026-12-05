@@ -7,7 +7,7 @@ Kelompok   : [12]
 Anggota 1  : [Carlos Fonazaro Marunduri / 260530911058]   (Mahasiswa A - Modul Data)
 Anggota 2  : [Moh Ilham Jaya Kusuma / 260530911054]   (Mahasiswa B - Modul Transaksi)
 Kelas      : [Pemrograman & Struktur Data]
-Repositori : [alamat repositori Git]
+Repositori : [https://github.com/carlosfonazaro/Tugas-Besar-Pemrograman-Struktur-Data-Sipus.git]
 
 BERKAS
   sipus.h        konstanta, struct, prototipe fungsi
